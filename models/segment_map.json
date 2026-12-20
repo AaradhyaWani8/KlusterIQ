@@ -1,0 +1,22 @@
+{
+  "1": {
+    "name": "Champions",
+    "action": "VIP loyalty perks, early access to new stock, and dedicated account support\u2014never over-discount.",
+    "kpi": "Retention Rate & Repeat Purchase Interval"
+  },
+  "2": {
+    "name": "Potential Loyalists",
+    "action": "Cross-sell bundles, free-shipping thresholds, and tiered loyalty nudges to lift order frequency.",
+    "kpi": "Repeat Order Rate & Average Order Value (AOV)"
+  },
+  "3": {
+    "name": "At-Risk",
+    "action": "Time-bound win-back campaigns (personalized reminders + targeted incentive) before full churn.",
+    "kpi": "Reactivation Rate within 30\u201360 Days"
+  },
+  "0": {
+    "name": "Hibernating / Lost",
+    "action": "Low-cost automated email reactivation only; suppress from high-spend paid retargeting.",
+    "kpi": "Cost-per-Reactivation & Unsubscribe Rate"
+  }
+}

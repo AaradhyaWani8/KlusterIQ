@@ -1,0 +1,5 @@
+Cluster,Segment,Customers,Total_Revenue,Recency_Med,Frequency_Med,Monetary_Med,Recency_Mean,Frequency_Mean,Monetary_Mean,AOV_Med,Cust_Share_%,Rev_Share_%
+1,Champions,1183,12124631.64,16.0,13.0,4861.72,27.83,19.09,10249.05,365.23,20.28,73.48
+3,At-Risk,1452,2729988.32,183.0,4.0,1443.45,226.94,5.01,1880.16,320.36,24.89,16.55
+2,Potential Loyalists,1243,1030924.83,24.0,3.0,708.26,28.2,3.02,829.38,251.7,21.31,6.25
+0,Hibernating / Lost,1956,614197.18,401.0,1.0,269.79,393.76,1.38,314.01,198.58,33.53,3.72
