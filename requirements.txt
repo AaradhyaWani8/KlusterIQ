@@ -1,9 +1,5 @@
-numpy<2
+streamlit
 pandas
+numpy
 scikit-learn
 joblib
-matplotlib
-seaborn
-openpyxl
-streamlit
-pyarrow==17.0.0
