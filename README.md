@@ -4,6 +4,8 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Clustering%20%7C%20PCA-orange?logo=scikit-learn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)
 
+> **Intern ID:** CIS1079
+
 > > **Live Interactive Dashboard:** [KlusterIQ Live App](https://klusteriq.streamlit.app/)
 
 **KlusterIQ** is an end-to-end unsupervised machine learning pipeline and interactive retention engine built on **1,067,371 real retail transactions** (UCI Online Retail II, 2009–2011). It segments **5,834 customers** into four stable, revenue-attributed behavioral tiers and maps each segment to an actionable marketing playbook.
